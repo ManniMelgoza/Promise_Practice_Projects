@@ -79,7 +79,7 @@ function time(ms){
         if (isShopOpen){
             setTimeout(resolve, ms)
         } else {
-            reject(console.log("sho is closed"))
+            reject(console.log("show is closed"))
         }
     });
 }
@@ -118,4 +118,4 @@ async function kitchen(){
     }
 }
 
-kitchen()
+kitchen();

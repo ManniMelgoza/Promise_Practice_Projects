@@ -9,13 +9,10 @@ let stocks = {
 
 let order = (fruitName, call_production) => {
     setTimeout(() => {
-        console.log(`${stocks.Fruits[fruitName]} was seletec`)
-
+        console.log(`${stocks.Fruits[fruitName]} was seletec`);
         call_production();
-    },2000)
-
+    }, 2000)
 };
-
 
 // EXAMPLE OF CALLBACK HELLLLLLLL
 
@@ -23,7 +20,6 @@ let production = () => {
 
     setTimeout(() => {
         console.log("Production has started")
-
         setTimeout(() => {
             console.log("the fruit has being chopped")
             setTimeout(() => {
@@ -72,5 +68,3 @@ order(0, production);
                               .finally
 
                     */
-
-
