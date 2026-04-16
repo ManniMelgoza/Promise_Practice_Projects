@@ -1,7 +1,3 @@
-
-const API_KEY = '42fd4a7dff0adba8e8bc71d63641ad18';
-
-
 const date = document.querySelector('#date');
 const city = document.querySelector('#city');
 const temp = document.querySelector('#temp');
@@ -33,7 +29,6 @@ date.innerHTML = `${month} ${day}, ${year}`;
 const getWeather = async () => {
     try {
         const cityName = document.getElementById('search-bar-input').value;
-        // fetch(`https://api.openweathermap.org/data/2.5/weather?q=${cityName}&appid=${API_KEY}
         const weatherDataFetch = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${cityName}&appid=${API_KEY}`, {
             headers: {
                 Accept: "applicaton/json"
